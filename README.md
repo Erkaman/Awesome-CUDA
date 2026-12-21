@@ -105,6 +105,8 @@ can be made faster on Kepler.
 
 * [GPU Pro Tip: Fast Histograms Using Shared Atomics on Maxwell](https://devblogs.nvidia.com/parallelforall/gpu-pro-tip-fast-histograms-using-shared-atomics-maxwell/) - It is shown how we can use shared memory atomics to implement a faster histogram implementation on Maxwell.
 
+* [Measuring recurrent-state replay on Jetson Thor](https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md) - CUDA inference benchmark that separates the verifier’s transient buffers, live recurrent state, and end-to-end throughput.
+
 ## Videos
 
 * [Intro to Parallel Programming CUDA -
