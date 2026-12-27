@@ -57,6 +57,7 @@ syncrhonization. A simple addition kernel is shown, and an optimized stencil
   programmer productivity.
 
 * [Parallel Primitives Library: chag::pp](https://newq.net/archived/www.cse.chalmers.se/pub/pp/) - This
+* [open-vgpu](https://github.com/nodus-compute/open-vgpu) - Apache-2.0 zero-CUDA-header pure-C CUDA/NVML virtualization shim (`libopenvgpu.so`, +0.08% kernel launch overhead, exact `cuMemGetInfo` virtualization, verified across Ampere, Ada, Hopper, and Blackwell).
   library provides the parallel primitives Reduction, Prefix Sum,
   Stream Compaction, Split, and Radix Sort. The authors have
   [demonstrated](https://newq.net/archived/www.cse.chalmers.se/pub/pp/stream_compaction_pres.pdf)
