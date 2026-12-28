@@ -63,6 +63,10 @@ syncrhonization. A simple addition kernel is shown, and an optimized stencil
   that their implementation of Stream Compaction and Prefix Sum are
   the fastest ones available!
 
+* [AMDA](https://github.com/cleett/amda) - A clean-room CUDA-compatible
+  runtime and compiler that runs unmodified CUDA binaries on AMD GPUs
+  without ROCm.
+
 ## Papers
 
 * [Multireduce and Multiscan on Modern GPUs](http://hiperfit.dk/pdf/marco-eilers-thesis.pdf) - In this
